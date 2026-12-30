@@ -8,7 +8,7 @@ REAL is a powerful e-commerce project built with two famous technologies Laravel
 ## Contributers
 
 Youssef Ghannam : Full Stack Dev
-Abderrahmane Loubachi ; Full Stack Dev
+Abderrahmane Loubachi : Full Stack Dev
 
 
 ## Key Features
